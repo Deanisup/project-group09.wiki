@@ -14,6 +14,10 @@ PhaseIV Group 9.pdf:
 
 https://github.com/TCNJ-degoodj/project-group09/blob/875a8c00b871920d0a0b8f18d12c4ea39d7a379e/docs/PhaseIV%20Group%209.pdf
 
+Phase VII.pdf:
+
+https://github.com/TCNJ-degoodj/project-group09/blob/aa5cbb509c9415871375152caab095ef737bcbf2/docs/Phase%20VII.pdf
+
 
 Project Proposal Video:
 
